@@ -1,0 +1,82 @@
+- id: strategy-lead
+  slug: strategy-lead
+  type: part-time
+  level: senior
+  location: Enschede / hybrid
+  published: true
+  title:
+    en: Strategy Lead
+    nl: Strategy Lead
+  about:
+    en: You help leadership teams find direction. You translate ambition, culture and market context into sharp strategy, clear narratives and practical roadmaps. You are comfortable in the boardroom and in workshops.
+    nl: Je helpt leadership-teams richting te vinden. Je vertaalt ambitie, cultuur en marktcontext naar scherpe strategie, heldere verhalen en praktische roadmaps. Je voelt je thuis in de boardroom én in workshops.
+  responsibilities:
+    en:
+      - Lead discovery, positioning and narrative projects for ambitious clients.
+      - Facilitate strategic workshops with leadership teams.
+      - Turn strategy into actionable plans and compelling stories.
+      - Collaborate with designers and project leads to keep strategy tangible.
+    nl:
+      - Leid discovery-, positionering- en narrative-projecten voor ambitieuze klanten.
+      - Begeleid strategische workshops met leadership-teams.
+      - Zet strategie om in actieplannen en overtuigende verhalen.
+      - Werk samen met designers en projectleiders om strategie tastbaar te houden.
+  requirements:
+    en:
+      - 7+ years of experience in brand strategy, transformation or organisational consulting.
+      - Strong facilitation and storytelling skills.
+      - Fluent in Dutch and English.
+      - Comfortable with ambiguity and senior stakeholders.
+    nl:
+      - 7+ jaar ervaring in brandstrategy, transformatie of organisatieadvies.
+      - Sterke facilitatie- en storytelling-skills.
+      - Vloeiend in Nederlands en Engels.
+      - Comfortabel met ambiguïteit en senior stakeholders.
+  niceToHave:
+    en:
+      - Experience with B-Corps, family businesses or non-profits.
+      - Background in organisational change or communications.
+    nl:
+      - Ervaring met B-Corps, familiebedrijven of non-profits.
+      - Achtergrond in organisatieverandering of communicatie.
+- id: project-coordinator
+  slug: project-coordinator
+  type: full-time
+  level: medior
+  location: Enschede / hybrid
+  published: true
+  title:
+    en: Project Coordinator
+    nl: Projectcoördinator
+  about:
+    en: You keep complex projects moving. You connect strategy, design and clients with clear planning, honest communication and calm under pressure. You make sure great ideas actually ship.
+    nl: Je houdt complexe projecten in beweging. Je verbindt strategie, design en klanten met duidelijke planning, eerlijke communicatie en kalmte onder druk. Je zorgt dat goede ideeën daadwerkelijk gelanceerd worden.
+  responsibilities:
+    en:
+      - Plan and coordinate multiple brand and transition projects.
+      - Be the daily contact for clients and partners.
+      - Track scope, budget and deadlines without losing quality.
+      - Support workshops and strategic sessions.
+    nl:
+      - Plan en coördineer meerdere merk- en transitieprojecten.
+      - Wees het dagelijkse aanspreekpunt voor klanten en partners.
+      - Houd scope, budget en deadlines in de gaten zonder kwaliteit uit het oog te verliezen.
+      - Ondersteun workshops en strategische sessies.
+  requirements:
+    en:
+      - 3+ years of project management in a creative or strategic agency.
+      - Excellent Dutch and English communication.
+      - Structured, proactive and people-oriented.
+      - Familiar with design and strategy workflows.
+    nl:
+      - 3+ jaar projectmanagement in een creatief of strategisch bureau.
+      - Uitstekende communicatie in Nederlands en Engels.
+      - Gestructuureerd, proactief en mensgericht.
+      - Bekend met design- en strategy-workflows.
+  niceToHave:
+    en:
+      - Experience with Notion, Miro or similar tools.
+      - A network of design or motion partners.
+    nl:
+      - Ervaring met Notion, Miro of vergelijkbare tools.
+      - Een netwerk van design- of motion-partners.

@@ -1,0 +1,176 @@
+- slug: purpose-driven-brands
+  date: '2026-07-15'
+  author: Supa Dupa
+  authorRole: Brand transformation studio
+  category: purpose
+  tags:
+    - purpose
+    - brand strategy
+    - leadership
+  image: /images/strategy-team.jpg
+  published: true
+  title:
+    en: Why purpose-driven brands outperform the market
+    nl: Waarom purpose-driven merken de markt overtreffen
+  excerpt:
+    en: Purpose is not a marketing slogan. It is the strategic filter that helps leadership teams decide what to do, what to stop doing, and what to invest in next.
+    nl: Purpose is geen marketing-slogan. Het is het strategische filter dat leadership-teams helpt beslissen wat ze doen, waarmee ze stoppen en waarin ze vervolgens investeren.
+  content:
+    en:
+      - type: paragraph
+        text: For decades, brand strategy was about standing out. Today, it is about standing for something. The companies that consistently outperform their markets are not the ones with the biggest ad budgets — they are the ones with the clearest sense of why they exist.
+      - type: heading
+        text: Purpose as a decision filter
+      - type: paragraph
+        text: A well-defined purpose does three things. It attracts the right talent, it repels the wrong opportunities, and it gives leaders a shared language when the path forward is unclear.
+      - type: quote
+        text: Purpose is not the story you tell. It is the reason people want to work with you.
+        author: Supa Dupa
+        role: Strategy team
+      - type: heading
+        text: Three signs your purpose is working
+      - type: list
+        items:
+          - Employees can explain it in their own words.
+          - Strategic decisions become faster and more consistent.
+          - Customers feel the difference, even when they cannot name it.
+      - type: paragraph
+        text: If your purpose lives only on a poster, it is not purpose. It is decoration. The real test is whether it shows up in hiring, in product choices, in partnerships and in the moments when saying no is harder than saying yes.
+    nl:
+      - type: paragraph
+        text: Decennialang ging brandstrategy over opvallen. Vandaag gaat het over ergens voor staan. De bedrijven die hun markt consistent overtreffen, zijn niet degenen met het grootste advertentiebudget — het zijn degenen met het helderste besef van waarom ze bestaan.
+      - type: heading
+        text: Purpose als beslissingsfilter
+      - type: paragraph
+        text: Een goed gedefinieerde purpose doet drie dingen. Hij trekt het juiste talent aan, weert de verkeerde kansen en geeft leiders een gedeelde taal als de weg vooruit onduidelijk is.
+      - type: quote
+        text: Purpose is niet het verhaal dat je vertelt. Het is de reden dat mensen met je willen werken.
+        author: Supa Dupa
+        role: Strategy team
+      - type: heading
+        text: Drie signalen dat je purpose werkt
+      - type: list
+        items:
+          - Medewerkers kunnen het in eigen woorden uitleggen.
+          - Strategische beslissingen worden sneller en consistenter.
+          - Klanten voelen het verschil, ook al kunnen ze het niet benoemen.
+      - type: paragraph
+        text: Als je purpose alleen op een poster leeft, is het geen purpose. Het is decoratie. De echte test is of hij terugkomt in werving, productkeuzes, partnerships en in de momenten waarin nee-zeggen moeilijker is dan ja-zeggen.
+- slug: transition-management-trust
+  date: '2026-06-22'
+  author: Supa Dupa
+  authorRole: Brand transformation studio
+  category: transition
+  tags:
+    - transition
+    - culture
+    - change management
+  image: /images/brainstorming.jpg
+  published: true
+  title:
+    en: 'Transition management: the undercurrent and the overt current'
+    nl: 'Transitiemanagement: de onderstroom en de bovenstroom'
+  excerpt:
+    en: 'Every organisation in transition has two currents: the visible one of structure, processes and behaviour, and the hidden one of trust, energy and culture.'
+    nl: 'Elke organisatie in transitie heeft twee stromen: de zichtbare van structuur, processen en gedrag, en de verborgen van vertrouwen, energie en cultuur.'
+  content:
+    en:
+      - type: paragraph
+        text: Most transition plans fail not because the strategy is wrong, but because the human side of change is ignored. New structures are drawn, processes are redesigned, and communication campaigns are launched. Yet people stall, resist or quietly revert to old habits.
+      - type: heading
+        text: The undercurrent
+      - type: paragraph
+        text: 'Beneath every org chart there is an undercurrent: Who is trusted? Who feels heard? Who believes the future will be better than the past? Ignore it, and your transition becomes a series of polite compliance exercises. Address it, and movement becomes possible.'
+      - type: quote
+        text: You cannot reorganise your way out of a trust deficit.
+        author: Supa Dupa
+        role: Transition team
+      - type: heading
+        text: Practical moves
+      - type: list
+        items:
+          - Name the transition honestly, including what is ending.
+          - Create small, visible wins that build confidence.
+          - Involve sceptics early; they often hold the keys to adoption.
+          - Design rituals that reinforce the new story.
+      - type: paragraph
+        text: The best transition managers think like choreographers, not mechanics. They keep one eye on the plan and one eye on the room.
+    nl:
+      - type: paragraph
+        text: De meeste transitieplannen mislukken niet omdat de strategie verkeerd is, maar omdat de menselijke kant van verandering wordt genegeerd. Nieuwe structuren worden getekend, processen herontworpen en communicatiecampagnes gelanceerd. Toch remmen mensen, verzetten ze zich of vallen stilletjes terug in oude gewoontes.
+      - type: heading
+        text: De onderstroom
+      - type: paragraph
+        text: 'Onder elk organigram ligt een onderstroom: Wie wordt vertrouwd? Wie voelt zich gehoord? Wie gelooft dat de toekomst beter is dan het verleden? Negeer hem, en je transitie wordt een reeks beleefde compliance-oefeningen. Adresseer hem, en beweging wordt mogelijk.'
+      - type: quote
+        text: Je kunt je niet uit een vertrouwensdeficitie herorganiseren.
+        author: Supa Dupa
+        role: Transition team
+      - type: heading
+        text: Praktische stappen
+      - type: list
+        items:
+          - Noem de transitie eerlijk, inclusief wat afloopt.
+          - Creëer kleine, zichtbare successen die vertrouwen opbouwen.
+          - Betrek sceptici vroeg; zij hebben vaak de sleutels tot adoptie.
+          - Ontwerp rituelen die het nieuwe verhaal versterken.
+      - type: paragraph
+        text: De beste transitiemanagers denken als choreografen, niet als monteurs. Ze houden één oog op het plan en één oog op de zaal.
+- slug: design-that-moves
+  date: '2026-05-08'
+  author: Supa Dupa
+  authorRole: Brand transformation studio
+  category: design
+  tags:
+    - design
+    - brand identity
+    - expression
+  image: /images/design-team.jpg
+  published: true
+  title:
+    en: 'Design that moves: from strategy to tangible expression'
+    nl: 'Design dat beweegt: van strategie naar tastbare expressie'
+  excerpt:
+    en: Design is not the final polish. It is the moment strategy becomes visible, tactile and emotional for the people who need to believe in it.
+    nl: Design is niet de laatste laklaag. Het is het moment waarop strategie zichtbaar, tastbaar en emotioneel wordt voor de mensen die erin moeten geloven.
+  content:
+    en:
+      - type: paragraph
+        text: Too often, design is brought in at the end of a strategy process. The thinking is done, the slides are approved, and then someone asks for a “visual translation.” The result is usually pretty, but powerless.
+      - type: heading
+        text: Design as a strategic act
+      - type: paragraph
+        text: When design is invited early, it does more than decorate. It surfaces tensions, clarifies choices and makes abstract strategy feel real. A strong identity system is a set of decisions — about what to amplify and what to leave out — made visible.
+      - type: quote
+        text: Good design does not explain the strategy. It embodies it.
+        author: Supa Dupa
+        role: Design team
+      - type: heading
+        text: What moves people
+      - type: list
+        items:
+          - Clarity before cleverness.
+          - Consistency with room to breathe.
+          - Details that signal intention.
+      - type: paragraph
+        text: The best brand expressions do not shout. They make people lean in. They give employees something to wear proudly and customers something to recognise instantly.
+    nl:
+      - type: paragraph
+        text: Design wordt vaak pas aan het einde van een strategieproces betrokken. Het denkwerk is gedaan, de slides goedgekeurd, en dan vraagt iemand om een “visuele vertaling.” Het resultaat is meestal mooi, maar machteloos.
+      - type: heading
+        text: Design als strategische daad
+      - type: paragraph
+        text: Als design vroeg wordt uitgenodigd, doet hij meer dan versieren. Hij brengt spanningen naar boven, maakt keuzes scherp en maakt abstracte strategie echt voelbaar. Een sterk identiteitssysteem is een set beslissingen — over wat te versterken en wat weg te laten — die zichtbaar wordt.
+      - type: quote
+        text: Goed design legt de strategie niet uit. Hij belichaamt hem.
+        author: Supa Dupa
+        role: Design team
+      - type: heading
+        text: Wat mensen beweegt
+      - type: list
+        items:
+          - Helderheid voor slimheid.
+          - Consistentie met ruimte om te ademen.
+          - Details die intentie signaleren.
+      - type: paragraph
+        text: De beste merkexpressies schreeuwen niet. Ze laten mensen naar voren leunen. Ze geven medewerkers iets om trots te dragen en klanten iets om direct te herkennen.

@@ -1,0 +1,192 @@
+{
+  "strategy-team": {
+    "webp": {
+      "200": "/images/optimised/strategy-team-200.webp",
+      "400": "/images/optimised/strategy-team-400.webp",
+      "600": "/images/optimised/strategy-team-600.webp",
+      "800": "/images/optimised/strategy-team-800.webp",
+      "1200": "/images/optimised/strategy-team-1200.webp"
+    },
+    "avif": {
+      "200": "/images/optimised/strategy-team-200.avif",
+      "400": "/images/optimised/strategy-team-400.avif",
+      "600": "/images/optimised/strategy-team-600.avif",
+      "800": "/images/optimised/strategy-team-800.avif",
+      "1200": "/images/optimised/strategy-team-1200.avif"
+    },
+    "blur": "/images/optimised/strategy-team-blur.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "marcellinus": {
+    "webp": {
+      "200": "/images/optimised/marcellinus-200.webp",
+      "400": "/images/optimised/marcellinus-400.webp",
+      "600": "/images/optimised/marcellinus-600.webp",
+      "800": "/images/optimised/marcellinus-800.webp",
+      "1200": "/images/optimised/marcellinus-1200.webp"
+    },
+    "avif": {
+      "200": "/images/optimised/marcellinus-200.avif",
+      "400": "/images/optimised/marcellinus-400.avif",
+      "600": "/images/optimised/marcellinus-600.avif",
+      "800": "/images/optimised/marcellinus-800.avif",
+      "1200": "/images/optimised/marcellinus-1200.avif"
+    },
+    "blur": "/images/optimised/marcellinus-blur.webp",
+    "width": 1600,
+    "height": 2400
+  },
+  "nieuweweme": {
+    "webp": {
+      "200": "/images/optimised/nieuweweme-200.webp",
+      "400": "/images/optimised/nieuweweme-400.webp",
+      "600": "/images/optimised/nieuweweme-600.webp",
+      "800": "/images/optimised/nieuweweme-800.webp",
+      "1200": "/images/optimised/nieuweweme-1200.webp"
+    },
+    "avif": {
+      "200": "/images/optimised/nieuweweme-200.avif",
+      "400": "/images/optimised/nieuweweme-400.avif",
+      "600": "/images/optimised/nieuweweme-600.avif",
+      "800": "/images/optimised/nieuweweme-800.avif",
+      "1200": "/images/optimised/nieuweweme-1200.avif"
+    },
+    "blur": "/images/optimised/nieuweweme-blur.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "haafkes": {
+    "webp": {
+      "200": "/images/optimised/haafkes-200.webp",
+      "400": "/images/optimised/haafkes-400.webp",
+      "600": "/images/optimised/haafkes-600.webp",
+      "800": "/images/optimised/haafkes-800.webp",
+      "1200": "/images/optimised/haafkes-1200.webp"
+    },
+    "avif": {
+      "200": "/images/optimised/haafkes-200.avif",
+      "400": "/images/optimised/haafkes-400.avif",
+      "600": "/images/optimised/haafkes-600.avif",
+      "800": "/images/optimised/haafkes-800.avif",
+      "1200": "/images/optimised/haafkes-1200.avif"
+    },
+    "blur": "/images/optimised/haafkes-blur.webp",
+    "width": 1600,
+    "height": 2845
+  },
+  "hartman": {
+    "webp": {
+      "200": "/images/optimised/hartman-200.webp",
+      "400": "/images/optimised/hartman-400.webp",
+      "600": "/images/optimised/hartman-600.webp",
+      "800": "/images/optimised/hartman-800.webp",
+      "1200": "/images/optimised/hartman-1200.webp"
+    },
+    "avif": {
+      "200": "/images/optimised/hartman-200.avif",
+      "400": "/images/optimised/hartman-400.avif",
+      "600": "/images/optimised/hartman-600.avif",
+      "800": "/images/optimised/hartman-800.avif",
+      "1200": "/images/optimised/hartman-1200.avif"
+    },
+    "blur": "/images/optimised/hartman-blur.webp",
+    "width": 1600,
+    "height": 1068
+  },
+  "vakmakers": {
+    "webp": {
+      "200": "/images/optimised/vakmakers-200.webp",
+      "400": "/images/optimised/vakmakers-400.webp",
+      "600": "/images/optimised/vakmakers-600.webp",
+      "800": "/images/optimised/vakmakers-800.webp",
+      "1200": "/images/optimised/vakmakers-1200.webp"
+    },
+    "avif": {
+      "200": "/images/optimised/vakmakers-200.avif",
+      "400": "/images/optimised/vakmakers-400.avif",
+      "600": "/images/optimised/vakmakers-600.avif",
+      "800": "/images/optimised/vakmakers-800.avif",
+      "1200": "/images/optimised/vakmakers-1200.avif"
+    },
+    "blur": "/images/optimised/vakmakers-blur.webp",
+    "width": 1600,
+    "height": 1067
+  },
+  "design-team": {
+    "webp": {
+      "200": "/images/optimised/design-team-200.webp",
+      "400": "/images/optimised/design-team-400.webp",
+      "600": "/images/optimised/design-team-600.webp",
+      "800": "/images/optimised/design-team-800.webp",
+      "1200": "/images/optimised/design-team-1200.webp"
+    },
+    "avif": {
+      "200": "/images/optimised/design-team-200.avif",
+      "400": "/images/optimised/design-team-400.avif",
+      "600": "/images/optimised/design-team-600.avif",
+      "800": "/images/optimised/design-team-800.avif",
+      "1200": "/images/optimised/design-team-1200.avif"
+    },
+    "blur": "/images/optimised/design-team-blur.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "brainstorming": {
+    "webp": {
+      "200": "/images/optimised/brainstorming-200.webp",
+      "400": "/images/optimised/brainstorming-400.webp",
+      "600": "/images/optimised/brainstorming-600.webp",
+      "800": "/images/optimised/brainstorming-800.webp",
+      "1200": "/images/optimised/brainstorming-1200.webp"
+    },
+    "avif": {
+      "200": "/images/optimised/brainstorming-200.avif",
+      "400": "/images/optimised/brainstorming-400.avif",
+      "600": "/images/optimised/brainstorming-600.avif",
+      "800": "/images/optimised/brainstorming-800.avif",
+      "1200": "/images/optimised/brainstorming-1200.avif"
+    },
+    "blur": "/images/optimised/brainstorming-blur.webp",
+    "width": 1600,
+    "height": 2264
+  },
+  "branding-docs": {
+    "webp": {
+      "200": "/images/optimised/branding-docs-200.webp",
+      "400": "/images/optimised/branding-docs-400.webp",
+      "600": "/images/optimised/branding-docs-600.webp",
+      "800": "/images/optimised/branding-docs-800.webp",
+      "1200": "/images/optimised/branding-docs-1200.webp"
+    },
+    "avif": {
+      "200": "/images/optimised/branding-docs-200.avif",
+      "400": "/images/optimised/branding-docs-400.avif",
+      "600": "/images/optimised/branding-docs-600.avif",
+      "800": "/images/optimised/branding-docs-800.avif",
+      "1200": "/images/optimised/branding-docs-1200.avif"
+    },
+    "blur": "/images/optimised/branding-docs-blur.webp",
+    "width": 1600,
+    "height": 2397
+  },
+  "business-plan": {
+    "webp": {
+      "200": "/images/optimised/business-plan-200.webp",
+      "400": "/images/optimised/business-plan-400.webp",
+      "600": "/images/optimised/business-plan-600.webp",
+      "800": "/images/optimised/business-plan-800.webp",
+      "1200": "/images/optimised/business-plan-1200.webp"
+    },
+    "avif": {
+      "200": "/images/optimised/business-plan-200.avif",
+      "400": "/images/optimised/business-plan-400.avif",
+      "600": "/images/optimised/business-plan-600.avif",
+      "800": "/images/optimised/business-plan-800.avif",
+      "1200": "/images/optimised/business-plan-1200.avif"
+    },
+    "blur": "/images/optimised/business-plan-blur.webp",
+    "width": 1600,
+    "height": 2397
+  }
+}

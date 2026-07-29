@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "single-font",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-07-26T13:07:54.249Z",
+        "reason": "User confirmed intentional single font matches original supadupa.nl design"
+      }
+    ]
+  }
+}

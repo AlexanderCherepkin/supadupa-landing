@@ -1,0 +1,224 @@
+{
+  "communities": {
+    "0": [
+      "audit_graph_corpus_ux_ui_audit_ru_impeccable_quieter",
+      "audit_graph_corpus_ux_ui_audit_ru_implementation_integrity",
+      "audit_graph_corpus_ux_ui_audit_ru_index_html",
+      "audit_graph_corpus_ux_ui_audit_ru_issue_ai_border_l4",
+      "audit_graph_corpus_ux_ui_audit_ru_issue_hardcoded_domains_jsonld",
+      "audit_graph_corpus_ux_ui_audit_ru_pattern_hardcoded_tailwind_colors",
+      "audit_graph_corpus_ux_ui_audit_ru_seo",
+      "audit_graph_corpus_ux_ui_audit_ru_src_pages_casepage",
+      "audit_graph_corpus_ux_ui_audit_ru_src_pages_insightpage",
+      "audit_graph_corpus_ux_ui_audit_ru_theming"
+    ],
+    "1": [
+      "audit_graph_corpus_ux_ui_audit_ru_finding_mobile_bottom_sheet",
+      "audit_graph_corpus_ux_ui_audit_ru_previous_audit_forms_notion_crm",
+      "audit_graph_corpus_ux_ui_audit_ru_previous_audit_seo_meta_sitemap",
+      "audit_graph_corpus_ux_ui_audit_ru_previous_audit_services_metrics",
+      "audit_graph_corpus_ux_ui_audit_ru_responsive_design",
+      "audit_graph_corpus_ux_ui_audit_ru_ux_ui_audit_supa_dupa_clone"
+    ],
+    "2": [
+      "audit_graph_corpus_ux_ui_audit_ru_dist_assets",
+      "audit_graph_corpus_ux_ui_audit_ru_issue_heavy_js_bundle",
+      "audit_graph_corpus_ux_ui_audit_ru_issue_missing_preload",
+      "audit_graph_corpus_ux_ui_audit_ru_motion_vendor",
+      "audit_graph_corpus_ux_ui_audit_ru_react_vendor"
+    ],
+    "3": [
+      "audit_graph_corpus_ux_ui_audit_ru_impeccable_optimize",
+      "audit_graph_corpus_ux_ui_audit_ru_issue_custom_cursor_hybrid_touch",
+      "audit_graph_corpus_ux_ui_audit_ru_issue_lenis_smooth_scroll",
+      "audit_graph_corpus_ux_ui_audit_ru_src_components_customcursor",
+      "audit_graph_corpus_ux_ui_audit_ru_src_hooks_uselenis"
+    ],
+    "4": [
+      "audit_graph_corpus_ux_ui_audit_ru_accessibility",
+      "audit_graph_corpus_ux_ui_audit_ru_finding_search_modal",
+      "audit_graph_corpus_ux_ui_audit_ru_finding_skip_to_content",
+      "audit_graph_corpus_ux_ui_audit_ru_pattern_motion_first_reduced_motion_second"
+    ],
+    "5": [
+      "audit_graph_corpus_ux_ui_audit_ru_impeccable_adapt",
+      "audit_graph_corpus_ux_ui_audit_ru_issue_theme_toggle_touch_target",
+      "audit_graph_corpus_ux_ui_audit_ru_pattern_missing_focus_indicators",
+      "audit_graph_corpus_ux_ui_audit_ru_theme_toggle_class"
+    ],
+    "6": [
+      "audit_graph_corpus_ux_ui_audit_ru_impeccable_harden",
+      "audit_graph_corpus_ux_ui_audit_ru_issue_form_errors_aria",
+      "audit_graph_corpus_ux_ui_audit_ru_src_components_contact",
+      "audit_graph_corpus_ux_ui_audit_ru_workshopbooking"
+    ],
+    "7": [
+      "audit_graph_corpus_ux_ui_audit_ru_finding_image_component",
+      "audit_graph_corpus_ux_ui_audit_ru_finding_pwa_manifest",
+      "audit_graph_corpus_ux_ui_audit_ru_performance"
+    ],
+    "8": [
+      "audit_graph_corpus_ux_ui_audit_ru_impeccable_polish",
+      "audit_graph_corpus_ux_ui_audit_ru_issue_duplicate_search_button",
+      "audit_graph_corpus_ux_ui_audit_ru_src_components_navigation"
+    ],
+    "9": [
+      "audit_graph_corpus_ux_ui_audit_ru_issue_page_loader_min_delay",
+      "audit_graph_corpus_ux_ui_audit_ru_src_components_pageloader",
+      "audit_graph_corpus_ux_ui_audit_ru_ux"
+    ]
+  },
+  "cohesion": {
+    "0": 0.24444444444444444,
+    "1": 0.4,
+    "2": 0.6,
+    "3": 0.5,
+    "4": 0.5,
+    "5": 0.5,
+    "6": 0.5,
+    "7": 0.6666666666666666,
+    "8": 0.6666666666666666,
+    "9": 0.6666666666666666
+  },
+  "gods": [
+    {
+      "id": "audit_graph_corpus_ux_ui_audit_ru_ux_ui_audit_supa_dupa_clone",
+      "label": "UX/UI аудит: Supa Dupa Clone",
+      "degree": 28
+    },
+    {
+      "id": "audit_graph_corpus_ux_ui_audit_ru_performance",
+      "label": "Производительность (Performance)",
+      "degree": 9
+    },
+    {
+      "id": "audit_graph_corpus_ux_ui_audit_ru_accessibility",
+      "label": "Доступность (Accessibility)",
+      "degree": 8
+    },
+    {
+      "id": "audit_graph_corpus_ux_ui_audit_ru_issue_hardcoded_domains_jsonld",
+      "label": "Хардкод https://github.com / supadupa.nl в строках JSON-LD",
+      "degree": 8
+    },
+    {
+      "id": "audit_graph_corpus_ux_ui_audit_ru_issue_heavy_js_bundle",
+      "label": "Тяжёлый JavaScript-бандл блокирует мобильную производительность",
+      "degree": 7
+    },
+    {
+      "id": "audit_graph_corpus_ux_ui_audit_ru_issue_theme_toggle_touch_target",
+      "label": "Touch-target переключателя темы слишком мал",
+      "degree": 7
+    },
+    {
+      "id": "audit_graph_corpus_ux_ui_audit_ru_issue_missing_preload",
+      "label": "motion-vendor + react-vendor не предзагружаются",
+      "degree": 7
+    },
+    {
+      "id": "audit_graph_corpus_ux_ui_audit_ru_issue_custom_cursor_hybrid_touch",
+      "label": "Кастомный курсор остаётся активным на гибридных тач-устройствах",
+      "degree": 6
+    },
+    {
+      "id": "audit_graph_corpus_ux_ui_audit_ru_implementation_integrity",
+      "label": "Целостность реализации (Implementation Integrity)",
+      "degree": 5
+    },
+    {
+      "id": "audit_graph_corpus_ux_ui_audit_ru_impeccable_optimize",
+      "label": "/impeccable optimize",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Motion-first, reduced-motion-second",
+      "target": "Производительность (Performance)",
+      "source_files": [
+        "UX_UI_AUDIT_RU.md",
+        "UX_UI_AUDIT_RU.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "note": "Bridges community 7 → community 4"
+    },
+    {
+      "source": "UX/UI аудит: Supa Dupa Clone",
+      "target": "Доступность (Accessibility)",
+      "source_files": [
+        "UX_UI_AUDIT_RU.md",
+        "UX_UI_AUDIT_RU.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "conceptually_related_to",
+      "note": "Bridges community 1 → community 4"
+    },
+    {
+      "source": "UX/UI аудит: Supa Dupa Clone",
+      "target": "Компонент изображений с AVIF/WebP srcset",
+      "source_files": [
+        "UX_UI_AUDIT_RU.md",
+        "UX_UI_AUDIT_RU.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "conceptually_related_to",
+      "note": "Bridges community 1 → community 7"
+    },
+    {
+      "source": "UX/UI аудит: Supa Dupa Clone",
+      "target": "Целостность реализации (Implementation Integrity)",
+      "source_files": [
+        "UX_UI_AUDIT_RU.md",
+        "UX_UI_AUDIT_RU.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "conceptually_related_to",
+      "note": "Bridges community 1 → community 0"
+    },
+    {
+      "source": "UX/UI аудит: Supa Dupa Clone",
+      "target": "Кастомный курсор остаётся активным на гибридных тач-устройствах",
+      "source_files": [
+        "UX_UI_AUDIT_RU.md",
+        "UX_UI_AUDIT_RU.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "conceptually_related_to",
+      "note": "Bridges community 1 → community 3"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `UX/UI аудит: Supa Dupa Clone` connect `Адаптивность и контекст аудитов` to `Целостность реализации и SEO`, `Производительность JS-бандла`, `Анимации и кастомный курсор`, `Доступность и reduced-motion`, `Touch-target и фокус`, `Формы и ARIA`, `Позитивные находки performance`, `Полировка навигации`, `UX лоадеров`?",
+      "why": "High betweenness centrality (0.761) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Touch-target переключателя темы слишком мал` connect `Touch-target и фокус` to `Полировка навигации`, `Адаптивность и контекст аудитов`, `Доступность и reduced-motion`?",
+      "why": "High betweenness centrality (0.108) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Хардкод https://github.com / supadupa.nl в строках JSON-LD` connect `Целостность реализации и SEO` to `Адаптивность и контекст аудитов`, `Формы и ARIA`?",
+      "why": "High betweenness centrality (0.106) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 3 inferred relationships involving `Производительность (Performance)` (e.g. with `Компонент изображений с AVIF/WebP srcset` and `PWA-манифест, service worker и офлайн-кэширование статики`) actually correct?",
+      "why": "`Производительность (Performance)` has 3 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 3 inferred relationships involving `Доступность (Accessibility)` (e.g. with `Поисковая модалка с клавиатурной навигацией` and `Skip-to-content link с видимым состоянием фокуса`) actually correct?",
+      "why": "`Доступность (Accessibility)` has 3 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `dist/assets/`, `src/pages/CasePage.tsx`, `.theme-toggle` to the rest of the system?",
+      "why": "14 weakly-connected nodes found - possible documentation gaps or missing edges."
+    }
+  ]
+}

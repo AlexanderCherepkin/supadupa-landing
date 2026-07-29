@@ -1,0 +1,293 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Self-hosted variable font subset (Latin, wght axis 200–800).
+   41 kB WOFF2 replaces the Google Fonts CSS + multiple static files round-trips. */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('/fonts/bricolage-grotesque-var.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --light-green: #d3f773;
+  --dark-green: #163300;
+  --supa-purple: #260a2f;
+}
+
+html.light, :root:not(.dark) {
+  --supa-lime: #d3f773;
+  --supa-green: #163300;
+  --supa-text: #68785c;
+  --supa-grey: #e0e0e0;
+  --supa-bg: #ffffff;
+  --supa-fg: #163300;
+  --supa-muted: #68785c;
+}
+
+html.dark {
+  --supa-lime: #e8ff9e;
+  --supa-green: #0f2400;
+  --supa-text: #b9c8ad;
+  --supa-grey: #2a3a22;
+  --supa-bg: #0b1a05;
+  --supa-fg: #e8ff9e;
+  --supa-muted: #8fa37f;
+}
+
+::selection {
+  background-color: var(--light-green);
+  color: var(--dark-green);
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+body {
+  margin: 0;
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  color: var(--supa-text);
+  background: var(--supa-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
+
+/* Typography refinements */
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* Swiper custom pagination */
+.swiper-pagination-bullet {
+  width: 2.5rem;
+  height: 2px;
+  background: var(--supa-grey);
+  border-radius: 0;
+  opacity: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.swiper-pagination-bullet-active {
+  background: var(--supa-grey);
+}
+
+.swiper-pagination-bullet-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 0%;
+  background: var(--light-green);
+  animation: bulletProgress 7s linear forwards;
+}
+
+@keyframes bulletProgress {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+
+/* Menu overlay blur effect */
+.menu-overlay:has(.menu-overlay__link:hover) .menu-overlay__link:not(:hover) {
+  filter: blur(8px);
+  opacity: 0.5;
+}
+
+/* Marquee track */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Hero entrance animations. Keep the hero text visible from the first paint so
+   the Largest Contentful Paint element (H1 "Supa Dupa") is reported early.
+   Only translate/rotate are animated; opacity stays at 1. */
+@media (prefers-reduced-motion: no-preference) and (pointer: fine) {
+  .hero-content .hero-fade-up,
+  .hero-content .hero-fade-up-lg {
+    animation-fill-mode: both;
+  }
+  .hero-content .hero-fade-up {
+    animation-name: hero-fade-up;
+    animation-duration: 0.6s;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .hero-content .hero-fade-up-lg {
+    animation-name: hero-fade-up-lg;
+    animation-duration: 0.9s;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .hero-content .hero-fade-up:nth-child(1) { animation-delay: 0.1s; }
+  .hero-content .hero-fade-up:nth-child(2) { animation-delay: 0.2s; }
+  .hero-content .hero-fade-up:nth-child(3) { animation-delay: 0.4s; }
+  .hero-content .hero-fade-up:nth-child(4) { animation-delay: 0.5s; }
+  .hero-content .hero-fade-up:nth-child(5) { animation-delay: 0.6s; }
+  .hero-content .hero-fade-up-lg { animation-delay: 0.2s; }
+}
+
+@keyframes hero-fade-up {
+  from { transform: translateY(20px); }
+  to   { transform: translateY(0); }
+}
+
+@keyframes hero-fade-up-lg {
+  from { transform: translateY(40px) rotateX(20deg); }
+  to   { transform: translateY(0) rotateX(0deg); }
+}
+
+/* Respect reduced motion: keep content visible, suppress decorative motion */
+@media (prefers-reduced-motion: reduce) {
+  .opacity-0,
+  .hero-content .hero-fade-up,
+  .hero-content .hero-fade-up-lg {
+    opacity: 1 !important;
+  }
+  .marquee-track,
+  .animate-pulse,
+  .hero-content .hero-fade-up,
+  .hero-content .hero-fade-up-lg {
+    animation: none !important;
+  }
+}
+
+/* Form input autofill styling */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px var(--supa-bg) inset;
+  -webkit-text-fill-color: var(--supa-fg);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--supa-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--supa-grey);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--supa-text);
+}
+
+/* Hide scrollbar while keeping content scrollable */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Skip-to-content link: visible only on focus */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 9999;
+  padding: 0.75rem 1.25rem;
+  background: var(--supa-green);
+  color: var(--supa-lime);
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+  outline: 3px solid var(--supa-lime);
+  outline-offset: 2px;
+}
+
+/* Bottom-sheet drag handle */
+.bottom-sheet-handle {
+  width: 3rem;
+  height: 0.35rem;
+  background: var(--supa-grey);
+  border-radius: 999px;
+}
+
+/* Bottom-sheet backdrop */
+.bottom-sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  z-index: 40;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+  background: var(--supa-bg);
+  color: var(--supa-fg);
+  border: 1px solid var(--supa-grey);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--supa-lime);
+  color: var(--supa-green);
+  border-color: var(--supa-lime);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid var(--supa-lime);
+  outline-offset: 2px;
+}

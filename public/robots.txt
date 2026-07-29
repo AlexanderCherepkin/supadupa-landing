@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /privacy
+
+Host: supadupa.nl
+Sitemap: https://supadupa.nl/sitemap.xml

@@ -1,0 +1,47 @@
+team:
+  - id: '1'
+    name: Michiel Mulder
+    role: Founder & Creative Director
+    bio: Strategic creative with 15+ years building brands that move people and markets.
+    image: /images/design-team.jpg
+    linkedIn: https://www.linkedin.com
+  - id: '2'
+    name: Sanne van Dijk
+    role: Strategy Director
+    bio: Turns complex positioning questions into clear narratives and executable plans.
+    image: /images/strategy-team.jpg
+    linkedIn: https://www.linkedin.com
+  - id: '3'
+    name: Tim Roelofs
+    role: Design Lead
+    bio: Believes great design is a conversation — between brand, people, and culture.
+    image: /images/branding-docs.jpg
+    linkedIn: https://www.linkedin.com
+  - id: '4'
+    name: Nadia El Idrissi
+    role: Project & Growth Lead
+    bio: Keeps teams aligned, clients happy and projects moving from first brief to launch.
+    image: /images/business-plan.jpg
+    linkedIn: https://www.linkedin.com
+milestones:
+  - year: '2018'
+    title: Supa Dupa was born
+    description: 'Started as a two-person studio in Enschede with one belief: brands are built from the inside out.'
+  - year: '2020'
+    title: First identity transformation
+    description: Led a full rebrand for a regional cultural institution, proving strategy and design could shift public perception.
+  - year: '2022'
+    title: Purpose-led growth
+    description: Expanded the team and shaped positioning programmes for B Corps, co-ops and mission-driven startups.
+  - year: '2024'
+    title: Movement as a method
+    description: Launched the Supa Dupa Workshop format — helping leadership teams move from ambition to action in one day.
+values:
+  - title: Substance over noise
+    description: We design brands that mean something. Every choice — from strategy to visual language — is grounded in truth.
+  - title: Better business
+    description: Profit and purpose can reinforce each other. We help organisations build durable value for people, planet and performance.
+  - title: Energy in collaboration
+    description: Good work happens when clients and creators think side by side. We bring momentum, not just deliverables.
+  - title: Movement as a metric
+    description: A brand only works if it moves the organisation forward. We measure success by the change it creates.

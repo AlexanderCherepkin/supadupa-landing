@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://supadupa.nl/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/work</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/work" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/work" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/about</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/about" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/about" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/services</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/services" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/services" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/insights</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/insights" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/insights" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/careers</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/careers" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/careers" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/workshop</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/workshop" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/workshop" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/privacy" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/privacy" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/cases/de-marcellinus</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/cases/de-marcellinus" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/cases/de-marcellinus" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/cases/nieuweweme</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/cases/nieuweweme" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/cases/nieuweweme" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/cases/haafkes</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/cases/haafkes" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/cases/haafkes" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/cases/hartman</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/cases/hartman" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/cases/hartman" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/cases/de-vakmakers</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/cases/de-vakmakers" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/cases/de-vakmakers" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/cases/b-corps</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/cases/b-corps" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/cases/b-corps" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/insights/purpose-driven-brands</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/insights/purpose-driven-brands" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/insights/purpose-driven-brands" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/insights/transition-management-trust</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/insights/transition-management-trust" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/insights/transition-management-trust" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://supadupa.nl/insights/design-that-moves</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://supadupa.nl/insights/design-that-moves" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://supadupa.nl/nl/insights/design-that-moves" />
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

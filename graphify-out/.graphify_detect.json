@@ -1,0 +1,24 @@
+{
+  "files": {
+    "code": [],
+    "document": [
+      "F:\\Agentic_Site\\supadupa-clone\\audit-graph-corpus\\UX_UI_AUDIT_RU.md"
+    ],
+    "paper": [],
+    "image": [],
+    "video": []
+  },
+  "total_files": 1,
+  "total_words": 876,
+  "needs_graph": false,
+  "warning": "Corpus is ~876 words - fits in a single context window. You may not need a graph.",
+  "skipped_sensitive": [],
+  "unclassified": [],
+  "walk_errors": [],
+  "ignored": [],
+  "pruned_noise_dirs": [
+    "F:\\Agentic_Site\\supadupa-clone\\audit-graph-corpus\\graphify-out\\"
+  ],
+  "graphifyignore_patterns": 0,
+  "scan_root": "F:\\Agentic_Site\\supadupa-clone\\audit-graph-corpus"
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Supa Dupa — Redirecting</title>
+    <script type="text/javascript">
+      // GitHub Pages SPA redirect hack:
+      // GitHub Pages serves this 404.html for any unknown route. We store the
+      // requested path in sessionStorage and redirect to the root index.html,
+      // where the app reads the stored path and navigates to it.
+      (function () {
+        var segment = 0
+        var location = window.location
+        var pathname = location.pathname
+        var search = location.search || ''
+        var hash = location.hash || ''
+
+        // If the app is deployed under a repository sub-path (e.g.
+        // https://username.github.io/repo-name/), increase segment count.
+        // For a custom domain or user/org site, leave it at 0.
+        var pathSegments = pathname.split('/').filter(Boolean)
+        var repoPrefix = pathSegments.slice(0, segment).join('/')
+        var appPath =
+          segment > 0
+            ? '/' + pathSegments.slice(segment).join('/') + search + hash
+            : pathname + search + hash
+
+        sessionStorage.setItem('spa-redirect-path', appPath)
+        location.replace((repoPrefix ? '/' + repoPrefix : '') + '/')
+      })()
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to Supa Dupa…</p>
+  </body>
+</html>

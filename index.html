@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#863bff" />
+    <meta name="description" content="Supa Dupa clone — strategic brand agency for organisations in transition. Let's build good companies." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://supadupa.nl/" />
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Supa Dupa — Clone" />
+    <meta property="og:title" content="Strategic brand agency for organisations in transition | Supa Dupa — Clone" />
+    <meta property="og:description" content="Supa Dupa helps leadership teams shape direction, guide transition and turn strategy into stories that move people." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://supadupa.nl/" />
+    <meta property="og:image" content="https://supadupa.nl/images/brainstorming.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Strategic brand agency for organisations in transition | Supa Dupa — Clone" />
+    <meta name="twitter:description" content="Supa Dupa helps leadership teams shape direction, guide transition and turn strategy into stories that move people." />
+    <meta name="twitter:image" content="https://supadupa.nl/images/brainstorming.jpg" />
+    <title>Strategic brand agency for organisations in transition | Supa Dupa — Clone</title>
+    <!-- JSON-LD: Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Supa Dupa — Clone",
+      "alternateName": "Supa Dupa",
+      "url": "https://supadupa.nl/",
+      "logo": "https://supadupa.nl/favicon.svg",
+      "image": "https://supadupa.nl/images/brainstorming.jpg",
+      "description": "Strategic brand agency for organisations in transition. We help leadership teams shape direction, guide transition, and turn strategy into stories that move people.",
+      "slogan": "Let's build good companies.",
+      "sameAs": [
+        "https://www.linkedin.com/company/example",
+        "https://www.instagram.com/example"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+31-53-234-0188",
+        "contactType": "sales",
+        "availableLanguage": ["English", "Dutch"]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rigtersbleek-Zandvoort 10",
+        "addressLocality": "Enschede",
+        "postalCode": "7521 BE",
+        "addressCountry": "NL"
+      }
+    }
+    </script>
+    <!-- Plausible analytics: privacy-first, no cookies. Replace data-domain with your real domain. -->
+    <script defer data-domain="supadupa.nl" src="https://plausible.io/js/script.js"></script>
+
+    <!-- Fallback: if JS fails, reveal content that starts with opacity-0 for animations. -->
+    <noscript>
+      <style>
+        .opacity-0 { opacity: 1 !important; }
+        .marquee-track { animation: none !important; }
+      </style>
+    </noscript>
+
+    <!-- Preload the mobile-hero LCP image (200/400 AVIF candidates). -->
+    <link rel="preload" href="/images/optimised/brainstorming-400.avif" as="image" type="image/avif" fetchpriority="high" media="(max-width: 640px)" />
+    <link rel="preload" href="/images/optimised/brainstorming-800.avif" as="image" type="image/avif" fetchpriority="high" media="(min-width: 641px)" />
+
+    <link rel="preload" href="/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin />
+
+    <!-- GitHub Pages SPA redirect restore: if 404.html stored a path, replay it -->
+    <script type="text/javascript">
+      (function () {
+        var redirect = sessionStorage.getItem('spa-redirect-path')
+        if (redirect) {
+          sessionStorage.removeItem('spa-redirect-path')
+          if (redirect !== window.location.pathname + (window.location.search || '') + (window.location.hash || '')) {
+            window.history.replaceState(null, '', redirect)
+          }
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

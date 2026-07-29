@@ -1,0 +1,254 @@
+- id: '1'
+  slug: de-marcellinus
+  name: Marcellinus
+  client: Marcellinus Boekelo
+  category: identity
+  year: '2023'
+  image: /images/marcellinus.jpg
+  excerpt: A place that matters. We shaped identity and direction for a beloved community church.
+  tags:
+    - Brand identity
+    - Strategy
+    - Community
+  challenge: The Marcellinus Church is a historic landmark in Boekelo, but its role in the community had become unclear over time. It needed a renewed sense of purpose that honoured tradition while inviting new generations in.
+  approach:
+    - Deep listening sessions with the board, congregation and local residents.
+    - Co-created a positioning around “a place to meet, experience and be inspired”.
+    - Designed a warm, timeless identity system including logo, colour palette, signage and digital templates.
+    - Aligned the organisation around a shared story and rollout plan.
+  result: A confident brand and clear direction that the board, volunteers and community could stand behind. Attendance at cultural events grew and the church became a more visible symbol of connection in the village.
+  metrics:
+    - label: Brand recognition
+      value: +40%
+      change: positive
+    - label: Cultural event attendance
+      value: +25%
+      change: positive
+    - label: Volunteer sign-ups
+      value: +18%
+      change: positive
+  beforeAfter:
+    - before: /images/brainstorming.jpg
+      after: /images/marcellinus.jpg
+      caption: From unclear signage to a warm, welcoming identity system.
+  pdfUrl: /api/case-pdf/marcellinus.pdf
+  quote:
+    text: The Marcellinus Church is a place that matters to Boekelo, a place to meet, to experience, to be inspired. I'm proud of the identity and direction we've built together.
+    author: Phillip Grob
+    role: Board member Marcellinus
+  gallery:
+    - /images/marcellinus.jpg
+    - /images/branding-docs.jpg
+    - /images/strategy-team.jpg
+  related:
+    - nieuweweme
+    - de-vakmakers
+- id: '2'
+  slug: nieuweweme
+  name: NieuweWeme
+  client: Team NieuweWeme
+  category: strategy
+  year: '2024'
+  image: /images/nieuweweme.jpg
+  excerpt: Connecting the human side of the team with a clear commercial direction.
+  tags:
+    - Strategy
+    - Marketing
+    - Culture
+  challenge: Team NieuweWeme had a strong culture and loyal customer base, but its story was fragmented across channels and the commercial direction felt disconnected from who they truly were.
+  approach:
+    - Interviewed employees, customers and leadership to uncover the real brand truth.
+    - Defined a sharp purpose, positioning and customer promise.
+    - Translated strategy into a practical marketing and communications framework.
+    - Coached the leadership team to embed the strategy in daily decisions.
+  result: A unified brand narrative that links culture to commercial growth. Marketing became more consistent, employee pride increased, and the team gained a clearer filter for opportunities.
+  metrics:
+    - label: Marketing consistency score
+      value: +55%
+      change: positive
+    - label: Employee pride index
+      value: +30%
+      change: positive
+    - label: Lead quality
+      value: +22%
+      change: positive
+  pdfUrl: /api/case-pdf/nieuweweme.pdf
+  quote:
+    text: Supa Dupa understands that marketing starts with who you truly are as an organization. They connect the human side of Team NieuweWeme with our commercial direction.
+    author: Menno Kunst
+    role: Owner NieuweWeme
+  gallery:
+    - /images/nieuweweme.jpg
+    - /images/business-plan.jpg
+    - /images/design-team.jpg
+  related:
+    - hartman
+    - b-corps
+- id: '3'
+  slug: haafkes
+  name: Haafkes
+  client: Aannemersbedrijf Haafkes
+  category: transition
+  year: '2023'
+  image: /images/haafkes.jpg
+  excerpt: Building the next chapter of a family business through strategy, identity and execution.
+  tags:
+    - Transition
+    - Family business
+    - Identity
+  challenge: A successful family business preparing for generational transition. The brand needed to reflect ambition and modernity without losing the trust and craftsmanship built over decades.
+  approach:
+    - Facilitated strategy days with the family and management team.
+    - 'Defined the next chapter: same values, sharper ambition.'
+    - Refreshed the visual identity and website to match the new positioning.
+    - Supported internal communication to bring employees and partners along.
+  result: A smooth transition to a refreshed brand that feels unmistakably Haafkes. The company entered its next growth phase with clarity, confidence and a stronger external presence.
+  metrics:
+    - label: External presence score
+      value: +45%
+      change: positive
+    - label: Employee retention
+      value: -30%
+      change: negative
+    - label: New project inquiries
+      value: +35%
+      change: positive
+  beforeAfter:
+    - before: /images/haafkes.jpg
+      after: /images/branding-docs.jpg
+      caption: From traditional contractor image to a confident, modern family brand.
+  pdfUrl: /api/case-pdf/haafkes.pdf
+  quote:
+    text: Supa Dupa helped us build towards our next chapter in a way that truly fits Haafkes. Not with a standard approach, but through a close partnership in strategy, identity and execution.
+    author: Lucas Haafkes
+    role: Owner Aannemersbedrijf Haafkes
+  gallery:
+    - /images/haafkes.jpg
+    - /images/brainstorming.jpg
+    - /images/strategy-team.jpg
+  related:
+    - de-marcellinus
+    - hartman
+- id: '4'
+  slug: hartman
+  name: Hartman
+  client: Hartman
+  category: strategy
+  year: '2024'
+  image: /images/hartman.jpg
+  excerpt: Strategic partner for practical guidance across tactical and operational steps.
+  tags:
+    - Strategy
+    - B2B
+    - Operations
+  challenge: Hartman needed more than a strategy document. They wanted a partner who could help advance their strategy and translate it into practical guidance for tactical and operational decisions.
+  approach:
+    - Mapped the strategic landscape together with the management team.
+    - Identified priority growth areas and the capabilities needed to win.
+    - Built a pragmatic roadmap with clear milestones and ownership.
+    - Provided ongoing sparring and facilitation to keep momentum.
+  result: A living strategy that is used in board conversations, team planning and customer conversations. Hartman moved from planning to doing with greater alignment and speed.
+  metrics:
+    - label: Strategic decision speed
+      value: +50%
+      change: positive
+    - label: Cross-team alignment
+      value: +38%
+      change: positive
+    - label: Customer conversation relevance
+      value: +42%
+      change: positive
+  pdfUrl: /api/case-pdf/hartman.pdf
+  quote:
+    text: Supa Dupa is a great strategic partner, bringing inspiration, ideas and advice that advance Hartman’s strategy, offering practical guidance for tactical and operational steps.
+    author: Stefanie Sijtsma Semmekrot
+    role: Managing Director Hartman
+  gallery:
+    - /images/hartman.jpg
+    - /images/business-plan.jpg
+    - /images/design-team.jpg
+  related:
+    - nieuweweme
+    - b-corps
+- id: '5'
+  slug: de-vakmakers
+  name: de Vakmakers
+  client: de Vakmakers
+  category: identity
+  year: '2024'
+  image: /images/vakmakers.jpg
+  excerpt: From the very first conversation we built a brand, initiative and community together.
+  tags:
+    - Identity
+    - Community
+    - Launch
+  challenge: 'A new initiative with a bold vision: bring makers and communities together around craft, learning and entrepreneurship. Everything — name, identity, story, launch — had to be built from scratch.'
+  approach:
+    - Named and positioned the initiative around maker culture and shared learning.
+    - Created a bold, modular identity system that participants could make their own.
+    - Built a launch narrative and campaign to attract the first community members.
+    - Designed the digital and physical touchpoints for the first events.
+  result: A distinctive launch that immediately attracted makers, partners and attention. The brand feels like a movement, not just an organisation, and the community keeps growing.
+  metrics:
+    - label: Launch sign-ups
+      value: +320%
+      change: positive
+    - label: Social share rate
+      value: +60%
+      change: positive
+    - label: Partner applications
+      value: +28%
+      change: positive
+  beforeAfter:
+    - before: /images/brainstorming.jpg
+      after: /images/vakmakers.jpg
+      caption: From loose ideas to a bold, modular identity system members can make their own.
+  pdfUrl: /api/case-pdf/vakmakers.pdf
+  quote:
+    text: Supa Dupa immediately understood exactly where we wanted to go from the very beginning. Not just for our brand, but also in what we wanted to build as an initiative and a community.
+    author: Lars Nieuwenhoff
+    role: Founder de Vakmakers
+  gallery:
+    - /images/vakmakers.jpg
+    - /images/branding-docs.jpg
+    - /images/brainstorming.jpg
+  related:
+    - de-marcellinus
+    - haafkes
+- id: '6'
+  slug: b-corps
+  name: B-Corps
+  client: B-Corps Network
+  category: digital
+  year: '2025'
+  image: /images/business-plan.jpg
+  excerpt: Digital storytelling that moves people toward better business.
+  tags:
+    - Digital design
+    - Storytelling
+    - Campaign
+  challenge: The B-Corps movement needed digital storytelling that could turn abstract values into relatable stories and inspire more companies to commit to better business.
+  approach:
+    - Developed a campaign narrative anchored in real company transformations.
+    - Designed a digital experience that guides visitors from awareness to action.
+    - Produced story-driven content formats for web, social and events.
+    - Built a measurement framework to track engagement and conversions.
+  result: A sharp, emotionally resonant digital campaign that increased sign-ups and strengthened the movement’s voice in the broader business conversation.
+  metrics:
+    - label: Campaign sign-ups
+      value: +75%
+      change: positive
+    - label: Average time on page
+      value: +45%
+      change: positive
+    - label: Cost per acquisition
+      value: -20%
+      change: negative
+  pdfUrl: /api/case-pdf/bcorps.pdf
+  gallery:
+    - /images/business-plan.jpg
+    - /images/design-team.jpg
+    - /images/strategy-team.jpg
+  related:
+    - nieuweweme
+    - hartman

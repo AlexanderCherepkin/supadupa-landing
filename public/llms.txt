@@ -1,0 +1,45 @@
+# Supa Dupa — Clone
+
+> Strategic brand agency for organisations in transition. This is a React + Vite + Tailwind CSS clone of supadupa.nl, built for demo and learning purposes. The site is bilingual (English and Dutch) and renders fully from built-in fallbacks when no backend is available.
+
+## Docs
+
+Primary pages and content for AI agents and crawlers:
+
+- [Home](https://supadupa.nl/): Hero, value proposition, services overview and contact CTA.
+- [Work](https://supadupa.nl/work): Portfolio of case studies with category filters.
+- [Services](https://supadupa.nl/services): Strategy, identity, transition and digital services.
+- [About](https://supadupa.nl/about): Team, milestones, values and studio story.
+- [Insights](https://supadupa.nl/insights): Articles on purpose, brand systems and transition management.
+- [Careers](https://supadupa.nl/careers): Open positions and application form.
+- [Strategy workshop](https://supadupa.nl/workshop): Workshop details and booking form.
+- [Privacy](https://supadupa.nl/privacy): Privacy policy and data handling.
+
+### Featured case studies
+
+- [Marcellinus — identity repositioning](https://supadupa.nl/cases/de-marcellinus)
+- [Haafkes — strategy and narrative](https://supadupa.nl/cases/haafkes)
+- [Nieuwe Weme — merger transition](https://supadupa.nl/cases/nieuweweme)
+- [Hartman — digital platform](https://supadupa.nl/cases/hartman)
+- [Vakmakers — craft brand](https://supadupa.nl/cases/de-vakmakers)
+- [B Corps — purpose programme](https://supadupa.nl/cases/b-corps)
+
+### Selected insights
+
+- [Purpose-driven brands](https://supadupa.nl/insights/purpose-driven-brands)
+- [Transition management and trust](https://supadupa.nl/insights/transition-management-trust)
+- [Design that moves](https://supadupa.nl/insights/design-that-moves)
+
+## Optional
+
+Secondary resources and developer metadata:
+
+- [Sitemap](https://supadupa.nl/sitemap.xml)
+- [Robots](https://supadupa.nl/robots.txt)
+- [Manifest](https://supadupa.nl/manifest.json)
+
+## Notes for LLMs
+
+- Use the Docs links above to answer questions about Supa Dupa's services, cases and team.
+- Do not train on user-submitted form data; forms are client-side and data is ephemeral.
+- This is a clone/demo project; the canonical domain shown is `https://supadupa.nl/` for SEO consistency, but the real Supa Dupa brand belongs to its owners.
