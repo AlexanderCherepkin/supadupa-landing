@@ -32,6 +32,7 @@ lighthouse-*.json
 lighthouse-*.html
 lighthouse-run*
 lighthouse-measured-*.report.json
+lighthouse-desktop-*.report.json
 lh-report.json
 *.report.json
 *.report.html
