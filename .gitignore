@@ -22,3 +22,18 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Generated runtime / audit artifacts
+graphify-out/
+audit-graph-corpus/
+test-results/
+screenshots/
+lighthouse-*.json
+lighthouse-*.html
+lighthouse-run*
+lighthouse-measured-*.report.json
+lh-report.json
+*.report.json
+*.report.html
+debug-body.html
+UX_UI_AUDIT_RU.md

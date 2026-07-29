@@ -1,5 +1,0 @@
-Performance node: audit_graph_corpus_ux_ui_audit_ru_performance -> Производительность (Performance) [Community 7]
-
-Edges of Производительность (Performance):
-
-Edges of Motion-first, reduced-motion-second:
